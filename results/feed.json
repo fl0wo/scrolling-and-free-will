@@ -1,0 +1,156 @@
+{
+ "people": 1000,
+ "interactions": 11713045,
+ "share_played": {
+  "0": 0.11491576746973071,
+  "1": 0.9885137454653418
+ },
+ "gap2": {
+  "people": 990,
+  "clips": 7760148,
+  "exits": 357588,
+  "rejected_share": {
+   "est": 0.3697209633858824,
+   "lo": 0.35290871425914716,
+   "hi": 0.3878594719735409,
+   "people": 990
+  },
+  "rejections_per_exit": {
+   "est": 7.19606082978176,
+   "lo": 6.6426694052485376,
+   "hi": 7.807159634960972,
+   "people": 990
+  },
+  "rejections_per_exit_median_person": 4.081245194659957,
+  "still_there_after_any_clip": {
+   "est": 0.8162183247020547,
+   "lo": 0.8079413884256529,
+   "hi": 0.8242198488511702,
+   "people": 990
+  },
+  "still_there_after_rejecting": {
+   "est": 0.8426146178433678,
+   "lo": 0.8320865563966319,
+   "hi": 0.8519007506393425,
+   "people": 990
+  },
+  "still_there_after_finishing": {
+   "est": 0.772846673526115,
+   "lo": 0.7647115054867484,
+   "hi": 0.781006980027783,
+   "people": 990
+  },
+  "long_sessions_without_rejection": 0.01670171732508464
+ },
+ "gap10": {
+  "people": 990,
+  "clips": 7760148,
+  "exits": 195545,
+  "rejected_share": {
+   "est": 0.3697209633858824,
+   "lo": 0.35290871425914716,
+   "hi": 0.3878594719735409,
+   "people": 990
+  },
+  "rejections_per_exit": {
+   "est": 13.159247232094915,
+   "lo": 12.093099528899604,
+   "hi": 14.306386495571772,
+   "people": 990
+  },
+  "rejections_per_exit_median_person": 7.26420581655481,
+  "still_there_after_any_clip": {
+   "est": 0.9243370100673338,
+   "lo": 0.9207641913400377,
+   "hi": 0.9277611499270475,
+   "people": 990
+  },
+  "still_there_after_rejecting": {
+   "est": 0.9290866519639752,
+   "lo": 0.9240104183105122,
+   "hi": 0.9335969127253161,
+   "people": 990
+  },
+  "still_there_after_finishing": {
+   "est": 0.9135657583461361,
+   "lo": 0.909673570798853,
+   "hi": 0.9172772550627594,
+   "people": 990
+  },
+  "long_sessions_without_rejection": 0.012043816999589948
+ },
+ "gap30": {
+  "people": 990,
+  "clips": 7760148,
+  "exits": 132372,
+  "rejected_share": {
+   "est": 0.3697209633858824,
+   "lo": 0.35290871425914716,
+   "hi": 0.3878594719735409,
+   "people": 990
+  },
+  "rejections_per_exit": {
+   "est": 19.439345178738705,
+   "lo": 17.82764803741227,
+   "hi": 21.268352629301255,
+   "people": 990
+  },
+  "rejections_per_exit_median_person": 10.611740953564219,
+  "still_there_after_any_clip": {
+   "est": 0.9505354794779687,
+   "lo": 0.9479807000262501,
+   "hi": 0.9528944314830593,
+   "people": 990
+  },
+  "still_there_after_rejecting": {
+   "est": 0.9532155174926406,
+   "lo": 0.9496236803961831,
+   "hi": 0.9564305822071572,
+   "people": 990
+  },
+  "still_there_after_finishing": {
+   "est": 0.9439221553998868,
+   "lo": 0.9412248226574007,
+   "hi": 0.9465436705168097,
+   "people": 990
+  },
+  "long_sessions_without_rejection": 0.010236483057605592
+ },
+ "activity": {
+  "in_the_two_most_active_groups": 873,
+  "clips_per_active_day_median_person": 200.74193548387098
+ },
+ "tapped_or_fed": {
+  "people": 687,
+  "videos": 56875,
+  "left_tapped": 0.17618579641338025,
+  "left_fed": 0.3847155030904621,
+  "long_tapped": 0.47627009464508796,
+  "long_fed": 0.28738417536775074
+ },
+ "faster_not_blinder": {
+  "people": 988,
+  "random_views": 42614,
+  "early": {
+   "auc": 0.6667606369380005,
+   "lo": 0.6530357704503602,
+   "hi": 0.6800272048302872
+  },
+  "late": {
+   "auc": 0.7032647876869087,
+   "lo": 0.6706744578478636,
+   "hi": 0.7406981011033754
+  },
+  "change_per_doubling": {
+   "est": -0.03848585193610499,
+   "lo": -0.053401181046720536,
+   "hi": -0.023335505584791805,
+   "views": 16899
+  }
+ },
+ "session_minutes": {
+  "median": 9.260416666666668,
+  "within_person_sd_log": 1.0201048668263444,
+  "sessions": 143972
+ }
+}
