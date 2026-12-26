@@ -2,6 +2,8 @@
 
 By Florian Sabani. This code rebuilds every number and data figure from the analysis in "What Scrolling Does to Free Will: Short Videos, the Brain, and the Heart in Islam".
 
+**Read the paper (PDF):** [English](pdf/what-scrolling-does-to-free-will-EN.pdf) · [Italiano](pdf/what-scrolling-does-to-free-will-IT.pdf)
+
 It reanalyzes two public datasets, runs two models of habit, and simulates a proposed experiment to see how many people it would need. **The experiment itself has not been run with people.**
 
 ```sh
@@ -36,4 +38,4 @@ Neither dataset is included here.
 
 ## License
 
-The code is under the MIT license. The datasets keep their own terms.
+The code is under the MIT license. It does not cover the paper in `pdf/`, which is © Florian Sabani. The datasets keep their own terms.
