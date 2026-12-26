@@ -71,7 +71,7 @@ for gap in (2, 10, 30):
     c = {k: u[k].to_numpy().astype(float) for k in u.columns}
     long = x.group_by(["user_id", "s"]).agg(pl.len().alias("n"), pl.col("rejected").sum()).filter(pl.col("n") >= 20)
     res[f"gap{gap}"] = {
-        "people": len(u), "clips": int(c["clips"].sum()), "exits": int(c["exits"].sum()),
+        "people": len(u), "clips": int(c["clips"].sum()), "clips_that_count": int(c["could_reject"].sum()), "exits": int(c["exits"].sum()),
         "rejected_share": ratio(c["rejected"], c["could_reject"], 1),
         "rejections_per_exit": ratio(c["rejected"], c["exits"], 2),
         "rejections_per_exit_median_person": float(np.median(c["rejected"] / c["exits"])),
@@ -135,7 +135,7 @@ for _ in range(400):
 res["faster_not_blinder"] = {"people": len(who), "random_views": len(r)}
 for k, m in bands.items():
     lo, hi = np.percentile(draws[k], [2.5, 97.5])
-    res["faster_not_blinder"][k] = {"auc": auc(long_view[m] == 1, others[m]), "lo": lo, "hi": hi}
+    res["faster_not_blinder"][k] = {"auc": auc(long_view[m] == 1, others[m]), "lo": lo, "hi": hi, "views": int(m.sum()), "watched_long": int(long_view[m].sum())}
 
 # time given to a random clip, within the same long session, per doubling of its place in the session
 w = r.filter(pl.col("length") >= 150)

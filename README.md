@@ -17,7 +17,7 @@ You need Python 3.12 or newer, about 6 GB of free space, and a few minutes after
 | `feed.py` | Swipe logs: quick rejections, exits, how active the users are, tapped or fed, faster or blinder |
 | `pause.py` | The app study: the experiment, the field data, repeated log entries, the survey |
 | `models.py` | The two models, "harder" and "locked" |
-| `experiment.py` | Simulates the proposed experiment, including a question that merely nags, to see what its two tests can tell apart |
+| `experiment.py` | Simulates the proposed experiment, including questions that merely nag, to see what its two tests can tell apart |
 | `figures.py` | Figures 2 and 3. Figure 1 is a drawing and has no code here |
 | `macros.py` | Writes the results as LaTeX macros into `numbers.tex` |
 | `common.py` | Shared helpers, including the checks against published figures |

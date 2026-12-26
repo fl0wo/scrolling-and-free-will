@@ -33,6 +33,7 @@ for name, k in (("AucEarly", "early"), ("AucLate", "late")):
     m[name], m[name + "Lo"], m[name + "Hi"] = two(b[k]["auc"]), two(b[k]["lo"]), two(b[k]["hi"])
 c = b["change_per_doubling"]
 m["Faster"], m["FasterLo"], m["FasterHi"] = (f"{abs(100 * x):.1f}" for x in (c["est"], c["hi"], c["lo"]))
+m["RejBase"], m["AucEarlyViews"], m["AucLateViews"] = f"{g['clips_that_count'] / 1e6:.1f} million", whole(b["early"]["views"]), whole(b["late"]["views"])
 m["RandomViews"], m["LongViews"] = whole(b["random_views"]), whole(c["views"])
 e = pause["experiment"]
 for name, k in (("ExpNothing", "nothing"), ("ExpMessage", "message"), ("ExpWait", "wait"), ("ExpOutA", "way_out_a"), ("ExpOutB", "way_out_b"), ("ExpOut", "way_out_both"), ("ExpHalf", "share_of_effect_from_waiting"), ("ExpGap", "way_out_minus_wait")):
@@ -70,12 +71,13 @@ x = models["blind_draws"]
 m["BlindLock"], m["BlindLockSmall"] = pct(x["can_lock"]), pct(x["can_lock_if_chance_is_small"])
 word = {50: "Fifty", 100: "One", 200: "Two", 400: "Four"}
 for x in trial["power"]:
-    m[f"Power{word[x['people']]}{'Tenth' if x['question_removes'] == 0.1 else 'Quarter'}"] = share(x["power"])
-for name, k in (("AccNone", "nothing is lost"), ("AccHalt", "a halt is enough"), ("AccChoice", "a missing choice"), ("AccWeak", "a weak will"), ("AccNag", "mere nagging")):
+    m[f"Power{'Avg' if x['reading'] == 'average' else ''}{word[x['people']]}{'Tenth' if x['question_removes'] == 0.1 else 'Quarter'}"] = share(x["power"])
+for name, k in (("AccNone", "nothing is lost"), ("AccHalt", "a halt is enough"), ("AccChoice", "a missing choice"), ("AccWeak", "a weak will"), ("AccNag", "mere nagging"), ("AccGrow", "growing nagging")):
     x = trial["accounts"][k]
     m[name + "Nothing"], m[name + "Wait"], m[name + "Question"], m[name + "Closer"], m[name + "Found"] = two(x["nothing"]), two(x["wait"]), two(x["question"]), share(x["closer"]), share(x["found"])
 for name, k in (("StopQuarter", "0.25"), ("StopThird", "0.35"), ("StopHalf", "0.5"), ("StopNag", "nagging")):
     m[name] = f"{trial['stop_chance'][k]:.3f}"
+m["TimesWish"], m["GrowFirst"], m["GrowSixth"] = f"{trial['total_time_over_total_wish_if_typical']:.1f}", f"{trial['stop_chance']['growing']:.3f}", f"{6 * trial['stop_chance']['growing']:.3f}"
 m["NoiseSd"], m["SessionMedian"] = two(trial["noise_sd_log"]), f"{feed['session_minutes']['median']:.0f}"
 bad = [k for k in m if not k.isalpha()]
 assert not bad, bad

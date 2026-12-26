@@ -1,12 +1,22 @@
 {
  "noise_sd_log": 1.0201048668263444,
- "overrun_log": 0.598836501088704,
+ "overrun_log": {
+  "typical": 0.598836501088704,
+  "average": -0.0014704685726929512
+ },
  "sessions_per_version": 6,
+ "total_time_over_total_wish_if_typical": 3.3214899756571863,
  "stop_chance": {
-  "nagging": 0.016916275024414062,
-  "0.25": 0.03705787658691406,
-  "0.35": 0.05955314636230469,
-  "0.5": 0.10607719421386719
+  "nagging": 0.016580581665039062,
+  "growing": 0.0028018951416015625,
+  "0.25": 0.03616905212402344,
+  "0.35": 0.05858421325683594,
+  "0.5": 0.10497474670410156
+ },
+ "stop_chance_if_average": {
+  "0.25": 0.015497207641601562,
+  "0.35": 0.025499343872070312,
+  "0.5": 0.04707145690917969
  },
  "accounts": {
   "nothing is lost": {
@@ -19,16 +29,16 @@
   },
   "a halt is enough": {
    "nothing": 1.0022570377717521,
-   "wait": 0.6999623894410197,
-   "question": 0.6995622982836927,
-   "closer": 0.0325,
+   "wait": 0.7017158280720384,
+   "question": 0.7013007997288816,
+   "closer": 0.03,
    "timed": 1.0,
-   "found": 0.0325
+   "found": 0.03
   },
   "a missing choice": {
    "nothing": 1.002344872409356,
-   "wait": 0.8493112135910902,
-   "question": 0.6992864667492921,
+   "wait": 0.8519850932839174,
+   "question": 0.701041596702793,
    "closer": 1.0,
    "timed": 1.0,
    "found": 1.0
@@ -44,52 +54,116 @@
   "mere nagging": {
    "nothing": 1.0009734177413805,
    "wait": 1.000522361211066,
-   "question": 0.9113031639828115,
+   "question": 0.9126038748739749,
    "closer": 1.0,
-   "timed": 0.025,
-   "found": 0.025
+   "timed": 0.045,
+   "found": 0.045
+  },
+  "growing nagging": {
+   "nothing": 1.0025524782111364,
+   "wait": 1.0025152302029945,
+   "question": 0.8725101997259428,
+   "closer": 1.0,
+   "timed": 0.0325,
+   "found": 0.0325
   }
  },
  "power": [
   {
+   "reading": "typical",
    "people": 50,
    "question_removes": 0.1,
-   "power": 0.2075
+   "power": 0.24
   },
   {
+   "reading": "typical",
    "people": 50,
    "question_removes": 0.25,
-   "power": 0.8425
+   "power": 0.835
   },
   {
+   "reading": "typical",
    "people": 100,
    "question_removes": 0.1,
-   "power": 0.3725
+   "power": 0.3925
   },
   {
+   "reading": "typical",
    "people": 100,
    "question_removes": 0.25,
-   "power": 0.9975
+   "power": 1.0
   },
   {
+   "reading": "typical",
    "people": 200,
    "question_removes": 0.1,
-   "power": 0.655
+   "power": 0.7425
   },
   {
+   "reading": "typical",
    "people": 200,
    "question_removes": 0.25,
    "power": 1.0
   },
   {
+   "reading": "typical",
    "people": 400,
    "question_removes": 0.1,
-   "power": 0.935
+   "power": 0.9375
   },
   {
+   "reading": "typical",
    "people": 400,
    "question_removes": 0.25,
    "power": 1.0
+  },
+  {
+   "reading": "average",
+   "people": 50,
+   "question_removes": 0.1,
+   "power": 0.04
+  },
+  {
+   "reading": "average",
+   "people": 50,
+   "question_removes": 0.25,
+   "power": 0.1325
+  },
+  {
+   "reading": "average",
+   "people": 100,
+   "question_removes": 0.1,
+   "power": 0.0525
+  },
+  {
+   "reading": "average",
+   "people": 100,
+   "question_removes": 0.25,
+   "power": 0.2475
+  },
+  {
+   "reading": "average",
+   "people": 200,
+   "question_removes": 0.1,
+   "power": 0.0925
+  },
+  {
+   "reading": "average",
+   "people": 200,
+   "question_removes": 0.25,
+   "power": 0.42
+  },
+  {
+   "reading": "average",
+   "people": 400,
+   "question_removes": 0.1,
+   "power": 0.1625
+  },
+  {
+   "reading": "average",
+   "people": 400,
+   "question_removes": 0.25,
+   "power": 0.7625
   }
  ]
 }
